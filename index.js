@@ -9,4 +9,24 @@ const subResult = document.getElementById("subResult")
 const paymentResult = document.getElementById("paymentResult");
 
 
+mySubmit.onclick = function(){
+    if(myCheckBox.checked){
+        subResult.textContent = 'You are subscribed!';
+    }
+    else{
+        subResult.textContent = 'You re NOT subscribed'
+    }
+    if(visaBtn.checked){
+        paymentResult.textContent = 'You are paying with visa';
+    }
+    else if(masterCardBtn.checked){
+        paymentResult.textContent = 'You are paying with master Card';
 
+    }
+    else if(payPalBtn.checked){
+        paymentResult.textContent = 'You are paying with Pay Pal';
+    }
+    else{
+        paymentResult.textContent = 'you must select a payment type';
+    }
+}
